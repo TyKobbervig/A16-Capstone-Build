@@ -166,3 +166,17 @@ Ty Kobbervig
 SWTC Web Development Capstone Project
 
 2026
+
+## Instructor Comments/Feedback
+
+### Quality Work
+
+- I am impressed that you independently integrated an interactive voice reader using the browser's Speech Synthesis API. This is a meaningful accessibility feature that directly supports your project's purpose.
+- The reader settings, theme toggle, and saved preferences work together to create a customizable reading experience.
+- Your README clearly describes the audience, project purpose, testing, and Week 16 build decisions.
+
+### Suggested Improvements
+
+- Handle invalid or corrupted saved preferences so the application can recover without an uncaught error.
+- Consider adding the proposed Home and About/Help views if they remain part of the project scope.
+- Use the documented filename `index.html` consistently; the submitted file is named `Index.html`.
